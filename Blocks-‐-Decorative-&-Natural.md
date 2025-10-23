@@ -39,5 +39,28 @@ _Frontiers_ adds a variety of decorative blocks to the game, ranging from new st
 
 Once fully grown into a Blighted Birch tree, you can obtain more saplings from the leaves.
 
-### Blighted Birch Woodset
+### Blighted Birch Wood Set
 ![Blighted Birch](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/blighted_birch.png)
+
+**Blighted Birch Wood** is a deep-purple colored wood set obtained from Blighted Birch trees. Naturally-grown logs have a unique property; their bark changes color based on the time of day, and when mined it will stay that color.
+- Cannot be found naturally; only grows from Blighted Birch Saplings
+- Has majority of items commonly found in a wood set (only missing signs and a boat)
+
+### Turtle Scute Bricks
+![Turtle Scute Bricks](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/turtle_scute_bricks.png)
+
+**Turtle Scute Bricks** are a decorative brick crafted from 8 Brick and 1 Turtle Scute.
+- When placed under a Note Block, it produces a log drum sound
+- Has matching stairs, slab, & wall
+
+### Pale Prismarine
+![Pale Prismarine Blocks](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/pale_prismarine_blocks.png)
+
+### Sea Glass
+![Sea Glass](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/sea_glass.png)
+
+### Tower Bricks
+![Tower Bricks](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/tower_bricks.png)
+
+### Eboncork Wood Set
+![Blighted Birch](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/eboncork.png)

@@ -56,11 +56,49 @@ Once fully grown into a Blighted Birch tree, you can obtain more saplings from t
 ### Pale Prismarine
 ![Pale Prismarine Blocks](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/pale_prismarine_blocks.png)
 
+**Pale Prismarine** blocks are a new variant of Prismarine blocks. They can be crafted by 8 of either Prismarine, Dark Prismarine or Prismarine Bricks, and 1 Pale Prismarine Shard (dropped by Elder Guardians).
+- Like regular Prismarine, all Pale Prismarine blocks slowly transition between colors
+- All block types (except Pale Sea Glass) have matching stairs, slabs, & walls
+
 ### Sea Glass
 ![Sea Glass](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/sea_glass.png)
+
+**Sea Glass** is a type of decorative glass. It can be crafted with 4 Prismarine Crystals and 1 Glass Block, producing 2 Sea Glass blocks. Pale Sea Glass can be crafted from 8 Sea Glass & 1 Pale Prismarine Shard.
+- Glows in the dark, allowing it to be seen from a distance
+- Slowly shifts between colors
+- Has pane variants
 
 ### Tower Bricks
 ![Tower Bricks](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/tower_bricks.png)
 
+**Tower Bricks** are a sleek white brick type. They are currently unobtainable.
+- Has an extremely high blast resistance & hardness, & can only be mined with a Cobalt Pickaxe
+- Has a mossy variant
+
+### Nether Brick (Additional Blocks)
+![New Nether Brick Content](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/nether_bricks.png)
+
+_Frontiers_ adds **Nether Brick Fence Gate**.
+
+### Red Nether Brick (Additional Blocks)
+![New Red Nether Brick Content](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/red_nether_bricks.png)
+
+_Frontiers_ adds **Cracked Red Nether Brick**, **Chiseled Red Nether Brick**, **Red Nether Brick Fence** & **Red Nether Brick Fence Gate** to bring it up to speed with current Nether Brick block types.
+
+### Blue Nether Brick Block Set
+![Blue Nether Bricks](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/blue_nether_bricks.png)
+
+***Blue Nether Bricks*** are a unique variant of Nether Bricks. They can be crafted with 2 Nether Bricks & 2 Warped Wart.
+- Comes in the same types of blocks regular Nether Bricks do
+
+### Purple Nether Brick Block Set
+![Purple Nether Bricks](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/purple_nether_bricks.png)
+
+***Purple Nether Bricks*** are a unique variant of Nether Bricks. They can be crafted with 2 Nether Bricks, 1 Nether Wart & 1 Warped Wart.
+- Comes in the same types of blocks regular Nether Bricks do
+
 ### Eboncork Wood Set
 ![Blighted Birch](https://raw.githubusercontent.com/TheArtyrian/frontiers-wiki-assets/refs/heads/main/images/eboncork.png)
+
+**Eboncork Wood** is a brown-red colored wood set obtained from the Crags. While it is currently unobtainable, it will be obtainable from large protruding spikes in the Crags in a future update.
+- Has majority of items commonly found in a wood set (only missing signs and a boat)
